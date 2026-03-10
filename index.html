@@ -1,0 +1,419 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Gayathri Jiii 🎂</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+text-align:center;
+overflow-x:hidden;
+color:white;
+}
+
+/* PAGE COLORS */
+
+.page1{background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);}
+.page2{background:linear-gradient(135deg,#2b5876,#4e4376);}
+.page3{background:linear-gradient(135deg,#134E5E,#71B280);}
+.page4{background:linear-gradient(135deg,#42275a,#734b6d);}
+.page5{background:linear-gradient(135deg,#373B44,#4286f4);}
+.page6{background:linear-gradient(135deg,#1f4037,#99f2c8);}
+.page7{background:#e7d2a8;color:#333;}
+.page8{background:linear-gradient(135deg,#141E30,#243B55);}
+
+.page{
+display:none;
+min-height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+padding:40px;
+position:relative;
+}
+
+.active{display:flex;}
+
+.bigTitle{
+font-family:'Great Vibes',cursive;
+font-size:80px;
+color:#FFD700;
+text-shadow:0 0 25px #FFD700,0 0 60px white;
+}
+
+.typing{
+font-family:'Great Vibes',cursive;
+font-size:34px;
+max-width:700px;
+line-height:1.6;
+min-height:120px;
+}
+
+/* PHOTO FRAMES */
+
+.photoFrame{
+padding:18px;
+border-radius:25px;
+box-shadow:0 0 35px rgba(255,215,0,.8);
+animation:floatPhoto 4s ease-in-out infinite;
+}
+
+.photoFrame img{
+width:420px;
+max-width:90vw;
+border-radius:20px;
+}
+
+.frame1{border:8px solid #FFD700;}
+.frame2{border:8px solid #ff66cc;}
+.frame3{border:8px solid #4da6ff;}
+.frame4{border:8px solid #00d4ff;}
+.frame5{border:8px solid #ffd700;}
+
+@keyframes floatPhoto{
+0%{transform:translateY(0);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0);}
+}
+
+/* BUTTON */
+
+button{
+padding:14px 35px;
+font-size:20px;
+border:none;
+border-radius:35px;
+background:#FFD700;
+color:black;
+font-weight:bold;
+cursor:pointer;
+margin:15px;
+}
+
+/* CONFETTI */
+
+.confetti{
+position:absolute;
+width:10px;
+height:10px;
+top:-10px;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(0);}
+100%{transform:translateY(100vh);}
+}
+
+/* FIREWORKS */
+
+.firework{
+position:absolute;
+width:4px;
+height:4px;
+border-radius:50%;
+animation:explode 1.2s ease-out forwards;
+}
+
+@keyframes explode{
+0%{transform:scale(1);}
+100%{transform:scale(25);opacity:0;}
+}
+
+/* FALLING HEARTS */
+
+.fallingHeart{
+position:absolute;
+top:-10px;
+font-size:24px;
+animation:fallHeart linear infinite;
+}
+
+@keyframes fallHeart{
+0%{transform:translateY(-10vh);}
+100%{transform:translateY(110vh);}
+}
+
+/* COLLAGE */
+
+.photoCollage{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+max-width:950px;
+margin-top:30px;
+}
+
+.photoCollage img{
+width:100%;
+border:10px solid black;
+box-shadow:0 10px 25px rgba(0,0,0,.4);
+transform:rotate(-3deg);
+}
+
+.photoCollage img:nth-child(even){
+transform:rotate(3deg);
+}
+
+.bmwText{
+font-family:'Great Vibes',cursive;
+font-size:45px;
+max-width:700px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<div id="page1" class="page page1 active">
+
+<h1 class="bigTitle">Happy Birthday Gayathri Jiii 💖</h1>
+
+<p class="typing" data-text="Happy Birthday Gayathri Jiii. Today celebrates someone who naturally brings warmth and positivity wherever she goes. Your kindness and genuine smile make people feel comfortable and happy around you."></p>
+
+<button onclick="nextPage(2)">Start the Journey</button>
+
+</div>
+
+
+<!-- PHOTO PAGES -->
+
+<div id="page2" class="page page2">
+<div class="photoFrame frame1"><img src="photo4.jpg"></div>
+<p class="typing" data-text="Gayathri, there is something naturally graceful about you. Your calm confidence and warm smile leave a lasting impression on everyone around you."></p>
+<button onclick="nextPage(3)">Next</button>
+</div>
+
+
+<div id="page3" class="page page3">
+<div class="photoFrame frame2"><img src="photo1.jpg"></div>
+<p class="typing" data-text="Some people brighten a room just by being present. Your kindness and sincerity are qualities that people remember for a long time."></p>
+<button onclick="nextPage(4)">Next</button>
+</div>
+
+
+<div id="page4" class="page page4">
+<div class="photoFrame frame3"><img src="photo2.jpg"></div>
+<p class="typing" data-text="Your smile carries a warmth that makes moments lighter and happier. It reflects the genuine person you are inside."></p>
+<button onclick="nextPage(5)">Next</button>
+</div>
+
+
+<div id="page5" class="page page5">
+<div class="photoFrame frame4"><img src="photo3.jpg"></div>
+<p class="typing" data-text="Confidence and kindness together create a rare combination. Your calm personality and thoughtful nature make people appreciate being around you."></p>
+<button onclick="nextPage(6)">Next</button>
+</div>
+
+
+<div id="page6" class="page page6">
+<div class="photoFrame frame5"><img src="photo5.jpg"></div>
+<p class="typing" data-text="Some moments become memorable not because of the place but because of the people in them. And sometimes someone nearby makes the moment even more interesting."></p>
+<button onclick="nextPage(7)">Final Memories</button>
+</div>
+
+
+<!-- MEMORY PAGE -->
+
+<div id="page7" class="page page7">
+
+<h2 style="font-family:'Great Vibes',cursive;font-size:55px;color:#333;">Beautiful Memories ✨</h2>
+
+<p style="font-family:'Great Vibes',cursive;font-size:32px;max-width:750px;color:#333;">
+Every photo here holds a beautiful memory,
+but the most special part of those memories is you.
+
+Happy Birthday Gayathri Jiii 💖
+</p>
+
+<div class="photoCollage">
+<img src="photo6.jpg">
+<img src="photo7.jpg">
+<img src="photo8.jpg">
+<img src="photo9.jpg">
+<img src="photo10.jpg">
+<img src="photo11.jpg">
+</div>
+
+<button onclick="nextPage(8)">Last Surprise</button>
+
+</div>
+
+
+<!-- FINAL PAGE -->
+
+<div id="page8" class="page page8">
+
+<h2 class="bmwText">So Gayathri Jiii… when will you buy me a BMW? 😌</h2>
+
+<div>
+
+<button onclick="alert('Good choice 😌 BMW loading soon!')">This Year</button>
+
+<button onmouseover="moveButton(this)">Next Year</button>
+
+<button onmouseover="moveButton(this)">Upcoming Year</button>
+
+</div>
+
+</div>
+
+
+
+<script>
+
+/* PAGE SWITCH */
+
+function nextPage(page){
+
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+
+document.getElementById("page"+page).classList.add("active");
+
+setTimeout(startTyping,200);
+
+createConfetti();
+
+if(page==7){
+startHearts();
+}
+
+}
+
+/* TYPING */
+
+function typeText(el,text){
+
+let words=text.split(" ");
+
+let i=0;
+
+function type(){
+
+if(i<words.length){
+
+el.innerHTML+=words[i]+" ";
+
+i++;
+
+setTimeout(type,200);
+
+}
+
+}
+
+type();
+
+}
+
+function startTyping(){
+
+document.querySelectorAll(".typing").forEach(el=>{
+
+el.innerHTML="";
+
+typeText(el,el.dataset.text);
+
+});
+
+}
+
+startTyping();
+
+/* CONFETTI */
+
+function createConfetti(){
+
+for(let i=0;i<20;i++){
+
+let conf=document.createElement("div");
+
+conf.className="confetti";
+
+conf.style.left=Math.random()*100+"%";
+
+conf.style.background=["red","yellow","blue","pink","white"][Math.floor(Math.random()*5)];
+
+conf.style.animationDuration=(Math.random()*3+2)+"s";
+
+document.body.appendChild(conf);
+
+}
+
+}
+
+/* FIREWORKS */
+
+function createFirework(){
+
+let f=document.createElement("div");
+
+f.className="firework";
+
+f.style.left=Math.random()*100+"%";
+
+f.style.top=Math.random()*60+"%";
+
+f.style.background=["#FFD700","#ff66cc","#4da6ff","#00d4ff"][Math.floor(Math.random()*4)];
+
+document.body.appendChild(f);
+
+setTimeout(()=>f.remove(),1200);
+
+}
+
+setInterval(createFirework,900);
+
+/* HEARTS */
+
+function startHearts(){
+
+let colors=["red","pink","white"];
+
+for(let i=0;i<30;i++){
+
+let heart=document.createElement("div");
+
+heart.className="fallingHeart";
+
+heart.innerHTML="❤";
+
+heart.style.left=Math.random()*100+"%";
+
+heart.style.color=colors[Math.floor(Math.random()*3)];
+
+heart.style.animationDuration=(Math.random()*4+3)+"s";
+
+document.body.appendChild(heart);
+
+}
+
+}
+
+/* RUNAWAY BUTTONS */
+
+function moveButton(btn){
+
+btn.style.position="absolute";
+
+btn.style.left=Math.random()*80+"%";
+
+btn.style.top=Math.random()*80+"%";
+
+}
+
+</script>
+
+</body>
+</html>
+```
